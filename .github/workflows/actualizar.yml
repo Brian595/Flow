@@ -1,1 +1,51 @@
+name: Actualizar Flow.m3u
+
+on:
+  workflow_dispatch:
+    inputs:
+      nueva_url:
+        description: "Pegá aquí la URL completa (con /live/)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Actualizar Flow.m3u en su lugar
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os
+          url = os.environ["URL_INPUT"].strip()
+          if "/live/" not in url:
+              raise SystemExit("La URL no contiene /live/")
+          base = url.split("/live/", 1)[0]
+
+          with open("Flow.m3u", "r", encoding="utf-8") as f:
+              data = f.read()
+
+          if "{{TOKEN_BASE}}" not in data:
+              raise SystemExit("No se encontró {{TOKEN_BASE}} en Flow.m3u")
+
+          data = data.replace("{{TOKEN_BASE}}", base)
+          with open("Flow.m3u", "w", encoding="utf-8") as f:
+              f.write(data)
+          PY
+        env:
+          URL_INPUT: ${{ inputs.nueva_url }}
+
+      - name: Guardar cambios en GitHub
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add Flow.m3u
+          git diff --staged --quiet || git commit -m "Actualizar Flow.m3u"
+          git push
 
