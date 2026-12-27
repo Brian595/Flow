@@ -1,9 +1,7 @@
 #EXTM3U
-
-
 #EXTINF:-1 tvg-id="CanalLaTele.py" tvg-name="LATELE" tvg-logo="https://dl.dropboxusercontent.com/scl/fi/2ymgja3es60jv7j0p529y/latele2.png?rlkey=v17n25yiwihd6u6cu0p2mp6mb&st=i7xmhyv5&dl=0" group-title="PARAGUAY ", LATELE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"wfs1w5pzU7-Uk3mQhtiHrA","kid":"Uby_Hx-D8w6RofG2_5FV7g"}],"type":"temporary"}
-https://edge-live01-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk4NDg5MTk2Iiwic2lwIjoiMTQyLjI0OS4xMjAuMTM3IiwicGF0aCI6Ii9saXZlL2M0ZWRzL0xBX1RFTEVfQzQvU0FfTGl2ZV9kYXNoX2NlbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI1ZDYzZjAxNWY2ZThlOTdlIiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cHM6Ly8yMDEuMjM1LjY2LjExNSIsImF1ZCI6IjI0NSIsInNvdXJjZXMiOls4NSwxNDQsMjEwLDg2LDg4XX0=.r-sL3V-2uOQBAFsXsPtYIEFT3G-I0ceN7G0lqgZ9tEEzBL1FHHylKq47dpv-ihFrajAxNroe_Hf2frFEILlTzg==/live/c4eds/LA_TELE_C4/SA_Live_dash_enc/LA_TELE_C4.mpd|origin=https://portal.app.flow.com.ar
+{{TOKEN_BASE}}/live/c4eds/LA_TELE_C4/SA_Live_dash_enc/LA_TELE_C4.mpd|origin=https://portal.app.flow.com.ar
