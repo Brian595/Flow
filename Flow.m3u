@@ -4,4 +4,4 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"wfs1w5pzU7-Uk3mQhtiHrA","kid":"Uby_Hx-D8w6RofG2_5FV7g"}],"type":"temporary"}
-https://lb-02-slo.cvattv.com.ar//live/c4eds/LA_TELE_C4/SA_Live_dash_enc/LA_TELE_C4.mpd|origin=https://portal.app.flow.com.ar
+{{TOKEN_BASE}}/live/c4eds/LA_TELE_C4/SA_Live_dash_enc/LA_TELE_C4.mpd|origin=https://portal.app.flow.com.ar
